@@ -12,7 +12,7 @@ This meeting consisted of initial discussions on the tech stack. The technologie
 
 **Backend**  
 (James, Ghaith, Tony, Chad, Kenny, Zi Hao)
-* Java Springboot
+* Java Spring Boot
 * Maven Package Manager
 
 **Frontend**  
