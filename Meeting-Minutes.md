@@ -34,7 +34,7 @@ This meeting consisted of initial discussions on the tech stack. The technologie
 * User Stories + Risk Assessment and RMP + Release Plan : Kenny, Zi Hao
 * SAD : Ghaith, Christina
 * Running Prototype + UI prototypes for Sprint 2 + Github Organization : Jan, Chad
-* Testing : James
+* Testing + Initial Backend Setup: James
 * Testing Plan (Sprint 2) + Sprint 1 Retrospective: Christina
 
 Issue Tracker : Github  
