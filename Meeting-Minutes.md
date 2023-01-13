@@ -36,6 +36,7 @@ This meeting consisted of initial discussions on the tech stack. The technologie
 * Running Prototype + UI prototypes for Sprint 2 + Github Organization : Jan, Chad
 * Testing + Initial Backend Setup: James
 * Testing Plan (Sprint 2) + Sprint 1 Retrospective: Christina
+* Final Revision + Submission: Christina
 
 Issue Tracker : Github  
 Internal Deadline: 23 January, 2023
