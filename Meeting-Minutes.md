@@ -22,7 +22,23 @@ This meeting consisted of initial discussions on the tech stack. The technologie
 
 **Deployment**  
 (James, Ghaith)  
- * Render
+* Render
+* Docker
+
+**Testing Tools**  
+* JUnit
+* Github Actions
+
+**Task Division**
+* Vision Document + Readme : Divleen, Tony
+* User Stories + Risk Assessment and RMP + Release Plan : Kenny, Zi Hao
+* SAD : Ghaith, Christina
+* Running Prototype + UI prototypes for Sprint 2 + Github Organization : Jan, Chad
+* Testing : James
+* Testing Plan (Sprint 2) + Sprint 1 Retrospective: Christina
+
+Issue Tracker : Github  
+Internal Deadline: 23 January, 2023
 
 ***
 
