@@ -2,7 +2,7 @@ This page serves as a guide to setting up the development environment for new de
 
 First, ensure Java is installed to at least version 11. To verify this, go into your terminal and run `java -version` as well as `javac -version`. They should both return versions of at least 11.
 
-Next, ensure Postgresql is installed. Go into psql under the default user (the default username should be `postgres` and run the command `CREATE DATABASE synapsis;` (do not forget the semi-colon). Run `\dt synapsis` to ensure that the database was created.
+Next, ensure Postgresql is installed. Go into psql under the default user (the default username should be `postgres` and run the command `CREATE DATABASE synapsis;` (do not forget the semi-colon). Run `\c synapsis` to ensure that the database was created.
 
 Next, install IntelliJ Ultimate Edition. You cannot use the free community edition for this project. If you have not done so, apply for a student license to get the ultimate edition for free.
 
