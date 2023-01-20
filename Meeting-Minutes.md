@@ -43,6 +43,23 @@ Internal Deadline: 23 January, 2023
 
 ***
 
+# Meeting #2 January 19, 2023 - 20:30 
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+* Discussed general setup of the project on GitHub, cloning and organization.
+* Discussed testing code and confirmed that 80% of code coverage was achieved. 
+* Discussed UI Mockup design.
+* Agreed on Story Points of each epic story.
+* Discussed each person achievement, tasks that they will need to take and any blockers if exist. 
+ 
+
+
+Issue Tracker : Github  
+Internal Deadline: 23 January, 2023
+
+
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
-* Meeting Minutes #2 :
+* Meeting Minutes #2 : Christina Darstbanian
