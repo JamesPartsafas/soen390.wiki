@@ -52,7 +52,7 @@ Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divlee
 * Discussed testing code and confirmed that 80% of code coverage was achieved. 
 * Discussed UI Mockup design.
 * Agreed on Story Points of each epic story.
-* Discussed each person achievement, tasks that they will need to take and any blockers if exist. 
+* Discussed each person achievement, tasks that they will need to do and any blockers if exist. 
  
 
 
