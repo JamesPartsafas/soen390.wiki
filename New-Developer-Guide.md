@@ -13,6 +13,8 @@ Once the project is open in IntelliJ, right-click the pom.xml file and go to Mav
 
 Then under src/main/java/resources, you should find a file named `application.properties` that contains some configuration information. Within this folder, create a new file titled `secrets.properties` and in the file write `spring.datasource.password=mypassword` where "mypassword" is your password to Postgres for the default user.
 
-All configuration should be done now. Ensure Postgres is running and then press the green play arrow at the top of the IntelliJ IDE to run the project. Navigate to `localhost:8080` to see the homepage. To verify the database is connected, navigate to `localhost:8080/login` and login with the information `joeuser@mail.com` and password of `1234`. To logout, navigate to `localhost:8080/logout` and click the button.
+All configuration should be done now. Ensure Postgres is running and then press the green play arrow at the top of the IntelliJ IDE to run the project. Navigate to `localhost:8080` to see the homepage. To verify the database is connected, navigate to `localhost:8080/login` and login with the information `joeuser@mail.com` and password of `12345678`. To logout, navigate to `localhost:8080/logout` and click the button.
 
 To run tests, go into IntelliJ under src/test/java and right-click the com.soen.synapsis package in the file explorer, then choose "Run tests". All tests should successfully run.
+
+To generate a code coverage report, enter a terminal such as Powershell and navigate to the root folder `soen390`, then run `mvn clean test`. A code coverage report should be generated.
