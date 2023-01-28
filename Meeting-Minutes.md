@@ -102,6 +102,12 @@ Discussed sprint 2 task division and future sprints tasks.
 **Future Sprints**
 - Style many pages (logout, 404, a bunch of stuff from this sprint, etc.)
 
+**Internal Deadline**
+- Internal deadline: February 13th
+- Presentation: February 16th
+
+Contact James for backend issues and Jan for frontend issues.
+
 ***
 
 # Meeting Minute Contributors
