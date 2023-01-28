@@ -66,8 +66,7 @@ Internal Deadline: 23 January, 2023
 
 Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
 
-Discussed sprint 2 task division
-Discussed future sprints tasks
+Discussed sprint 2 task division and future sprints tasks.
 
 **Sprint 2 Task Division**
 - Finish login:
