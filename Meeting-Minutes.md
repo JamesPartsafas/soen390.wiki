@@ -61,7 +61,7 @@ Internal Deadline: 23 January, 2023
 
 ***
 
-# Meeting #1 January 27, 2023 - 20:50
+# Meeting #3 January 27, 2023 - 20:50
 **Participants**
 
 Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
