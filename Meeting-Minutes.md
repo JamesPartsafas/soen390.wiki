@@ -101,6 +101,7 @@ Discussed sprint 2 task division and future sprints tasks.
 
 **Future Sprints**
 - Style many pages (logout, 404, a bunch of stuff from this sprint, etc.)
+- Fix broken links
 
 **Internal Deadline**
 - Internal deadline: February 13th
