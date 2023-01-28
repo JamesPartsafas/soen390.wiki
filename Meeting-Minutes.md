@@ -93,10 +93,11 @@ Discussed sprint 2 task division and future sprints tasks.
 	- Deployment (Ghaith)
 	- Integrate testing/PMD with Github Actions (James)
 - Documentation:
-	- Vision Document:  Tony, Divleen
-	- Diagrams: Ghaith, Christina, Jan
-	- User stories: Kenny, Zi Hao
-	- Testing Plan: Chad
+	- 3, 7: Christina
+	- 1: Tony, Divleen
+	- 2, 4, 8: Kenny, Zi Hao
+	- 10: Chad
+	- 9: Jan
 
 **Future Sprints**
 - Style many pages (logout, 404, a bunch of stuff from this sprint, etc.)
