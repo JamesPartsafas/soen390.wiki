@@ -119,8 +119,8 @@ This meeting consisted of Q&A between team members, brainstorming the release pl
 
 **Sprint 3 Release Plan**
 
-- User story #4 Job searching
-- Finishing User story #9 Management of jobs (recruiter)
+- User story #4 Job searching.
+- Finishing User story #9 Management of jobs (recruiter).
 - Finishing  Profile ( picture, default cover letter, default resume).
 - Notification system user story #5.
 
