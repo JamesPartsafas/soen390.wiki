@@ -115,7 +115,7 @@ Contact James for backend issues and Jan for frontend issues.
 
 Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
 
-This meeting consisted of questions and answers between team members, brainstorming sprint 3 release plan and round table.
+This meeting consisted of Q&A between team members, brainstorming the release plan for sprint#3 and round table of our progress for sprint #2.
 
 **Sprint 3 Release Plan**
 
