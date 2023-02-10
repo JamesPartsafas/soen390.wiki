@@ -125,8 +125,31 @@ This meeting consisted of Q&A between team members, brainstorming the release pl
 - Notification system user story #5.
 
 ***
+# Meeting #5 February 9, 2023 - 20:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+In this meeting, there was a Q&A between members. We went over each member's work done and issues. A summary of things that each member discussed:
+- James finished his parts (login with SSO, register as companies, set pass to minimum 8 length) - no issues.
+- Jan is 90% done with his parts, just needs to push change - no issues.
+- Zi Hao finished the backend "marking" feature, but the "unmarking" is to do. Next sprint can start working on the front-end for this feature.
+- Chad created the PR for the frontend of the Networking page - the PR needs to be reviewed before merging to main.
+- Kenny finished the "make connection" feature - merged it to main.
+- Ghaith worked on deploying the application on Render by containerizing it using Docker
+- Christina finishing up the user profile page - no issues.
+- Divleen finished the admin account creation screen - merged it to main.
+- Tony implemented the "create job posting" and created the PR. Needs to do the edit and delete feature.
+
+Other Discussion Point:
+- Start using JavaDoc to generate source code documentation
+- Each member should record their own Start/Finish dates of their worked features on the Release Plan Excel Sheet
+
+
+***
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
 * Meeting Minutes #2 : Christina Darstbanian
 * Meeting Minutes #3 : Tony Yang
 * Meeting Minutes #4 : Zi Hao Tan
+* Meeting Minutes #5 : Kenny Phan
