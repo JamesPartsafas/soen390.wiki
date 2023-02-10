@@ -128,5 +128,5 @@ This meeting consisted of Q&A between team members, brainstorming the release pl
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
 * Meeting Minutes #2 : Christina Darstbanian
-* Meeting Minutes #3 : 
+* Meeting Minutes #3 : Tony Yang
 * Meeting Minutes #4 : Zi Hao Tan
