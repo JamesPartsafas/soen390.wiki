@@ -130,7 +130,7 @@ This meeting consisted of Q&A between team members, brainstorming the release pl
 
 Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
 
-In this meeting, there was a Q&A between members. We went over each member's work done and issues for Sprint #2. A summary of things that each member discussed:
+This meeting was a mid-sprint check-in to review the current sprint 2 progress. There was a Q&A between members and we went over each member's work done and issues for Sprint #2. A summary of things that each member discussed:
 - James finished his parts (login with SSO, register as companies, set pass to minimum 8 length) - no issues.
 - Jan is 90% done with his parts, just needs to push change - no issues.
 - Zi Hao finished the backend "marking" feature, but the "unmarking" is to do. Next sprint can start working on the front-end for this feature.
