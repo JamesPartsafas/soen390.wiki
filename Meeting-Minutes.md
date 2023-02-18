@@ -147,9 +147,92 @@ Other Discussion Point:
 
 
 ***
+# Meeting #6 February 17, 2023 - 21:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+This meeting concludes the sprint #2. We discussed the sprint #3 task division, and future sprints:
+
+- PR Reviewers for Backend:
+Ghaith, Kenny, and Zi Hao
+
+- PR Reviewers for Frontend:
+Jan, Christina, and Divleen
+
+- Debuggers:
+Ghaith, Kenny, and Divleen
+
+- Backend Task Distribution
+  - James
+    - Fix SSO Validation
+    - Fix profile page bug
+    - Add both for profile + company profile  picture upload + description
+  - Chad
+    - Password reset + put questions on register 
+    - Fix profile page bug
+    - Add both for profile + company profile  picture upload + description
+  - Ghaith
+    - Search results shouldn’t show admin users
+    - Chat with connected users in real-time
+    - Notification system user story
+  - Kenny
+    - Apply to jobs, application
+    - Differentiate job postings third party
+    - Indicate mandatory application documents
+  - Zi Hao
+    - Apply to jobs, application
+    - Differentiate job postings third party
+    - Indicate mandatory application documents
+  - Tony
+    - Allow edit/delete of job postings + job listing page
+
+- Front Task Distribution
+  - Zi Hao
+    - Mark/unmark recruiters
+  - Divleen
+    - Password reset form + front end of registration (add password confirm box)
+    - Style job creation (go to /createjob), job view page (go to /job/1) after it is saved
+  - Christina
+    - Edit Candidate/recruiter profile: front-end field checks
+    - Company: front end field checks
+    - If logged in as a recruiter or candidate or company, you can send a connection request
+
+- Bugs to fix by Jan
+   - Fix the button of the edit profile when I am checking someone’s else profile
+   - Website responsiveness 
+   - Fix broken links when we style the pages(navbar)  
+   - Put log out button in navbar when logged in 
+   - Home page buttons (to eg create job) should redirect to login if user is not logged in. If he is logged in but not a recruiter, that button should not appear. (same for other buttons)
+   - Change navbar what need to appear for recruiter not appear in candidate  
+   - In signup page, link to register page should work
+   - When you scroll all the way down, sometimes there’s a blank band under the footer
+   - Cleaning Footer links 
+
+
+- Documentation 
+   - 3 => completed by Christina and Ghaith - review by James diagrams + text  
+   - 10 => completed by James => add Jacoco pics + pics of examples test cases
+   - 9 => completed by Jan
+   - 1 => completed by Divleen - reviewed by Christina 
+   - 2,4,8 completed by Zi Hao, Kenny - review only 4 by tony 
+
+- Future Sprints
+   - display job on recruiter
+   - 404 page
+   - Search job 
+   - Admin dashboard + banning + reviewing messages 	
+   - Job searching preferences
+   - Save job postings
+   - Style many pages (log out, register, 404, a bunch of stuff from this sprint, etc)
+   - Fix broken links when we style the pages
+
+
+***
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
 * Meeting Minutes #2 : Christina Darstbanian
 * Meeting Minutes #3 : Tony Yang
 * Meeting Minutes #4 : Zi Hao Tan
 * Meeting Minutes #5 : Kenny Phan
+* Meeting Minutes #6 : Kenny Phan
