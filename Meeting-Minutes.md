@@ -228,7 +228,7 @@ Ghaith, Kenny, and Divleen
    - Fix broken links when we style the pages
 
 ***
-# Meeting #6 February 24, 2023 - 20:00
+# Meeting #7 February 24, 2023 - 20:00
 **Participants**
 
 Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
