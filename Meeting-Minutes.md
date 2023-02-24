@@ -227,6 +227,25 @@ Ghaith, Kenny, and Divleen
    - Style many pages (log out, register, 404, a bunch of stuff from this sprint, etc)
    - Fix broken links when we style the pages
 
+***
+# Meeting #6 February 24, 2023 - 20:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+This was the first meeting of sprint #3 to discuss the progress done so far.
+
+- James: Fixed the Google SSO authentication bug
+- Christina: Almost done with showing the logout button in the navbar when the user is signed in
+
+During the meeting, it was reconfirmed that the additional features for this application will:
+- Job saving
+- Having a company page
+
+The meeting concluded with assigning the following tasks for spring 4:
+- Encryption
+- Job Frontend Implementation
+- Finish the notification system
 
 ***
 # Meeting Minute Contributors
@@ -236,3 +255,4 @@ Ghaith, Kenny, and Divleen
 * Meeting Minutes #4 : Zi Hao Tan
 * Meeting Minutes #5 : Kenny Phan
 * Meeting Minutes #6 : Kenny Phan
+* Meeting Minutes #7 : Ghaith Chrit
