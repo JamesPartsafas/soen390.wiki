@@ -247,6 +247,27 @@ The meeting concluded with assigning the following tasks for spring 4:
 - Job Frontend Implementation
 - Finish the notification system
 
+
+
+# Meeting #8 March 02, 2023 - 20:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+This was the first meeting of sprint #3 to discuss the progress done so far.
+
+all developers are almost done with their parts, except tony's still needs to do edit page of job posting
+developers discussed other potential bugs and other features that need to be implemented. 
+
+
+The meeting concluded with assigning the following tasks for spring 4:
+- Encryption
+- Job Frontend Implementation
+- other notification types such as jobs and friends 
+- do suggested jobs feature 
+- document upload 
+
+
 ***
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
@@ -256,3 +277,4 @@ The meeting concluded with assigning the following tasks for spring 4:
 * Meeting Minutes #5 : Kenny Phan
 * Meeting Minutes #6 : Kenny Phan
 * Meeting Minutes #7 : Ghaith Chrit
+* Meeting Minutes #8 : Christina Darstbanian
