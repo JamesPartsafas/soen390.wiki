@@ -268,6 +268,32 @@ The meeting concluded with assigning the following tasks for spring 4:
 - document upload 
 
 
+
+# Meeting #9 March 09, 2023 - 20:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+Other Issues
+- documents to be submitted Saturday, 11/03/2023
+
+Sprint Planning for Sprint #4
+- Verification of companies
+- File uploading
+- Job filtering, bookmarking, and notifications
+- Harassment reporting, warning, and banning
+- Admin dashboard
+- Settings page
+- Additional frontend pages
+- Responsiveness
+- Localization
+- Bug fixes
+- Smaller, less important issues moved to Sprint #5
+
+**Internal Deadline**
+- Internal deadline: March 25th
+- Presentation: April 1st
+
 ***
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
@@ -278,3 +304,4 @@ The meeting concluded with assigning the following tasks for spring 4:
 * Meeting Minutes #6 : Kenny Phan
 * Meeting Minutes #7 : Ghaith Chrit
 * Meeting Minutes #8 : Christina Darstbanian
+* Meeting Minutes #9 : Jan Ong
