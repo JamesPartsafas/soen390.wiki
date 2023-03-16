@@ -294,6 +294,19 @@ Sprint Planning for Sprint #4
 - Internal deadline: March 25th
 - Presentation: April 1st
 
+# Meeting #10 March 16, 2023 - 17:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+- Tests have been written by Chad for the notification system
+- James will investigate in UpdateAppUserProfileControllerTest
+- It was decided to make presentation slides for the sprint 4 demo
+- Responsiveness for the site will be made for any browser side down to the iPhone screen size (412 pixels)
+- It was decided that when a recruiter visits an external job posting page, they should see an apply button in addition to edit and delete
+- The purpose of users being able to save job search filters was clarified as being needed in the job recommendation system
+- The next team meeting was decided to take place on March 23 at 4:00 PM
+
 ***
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
@@ -305,3 +318,4 @@ Sprint Planning for Sprint #4
 * Meeting Minutes #7 : Ghaith Chrit
 * Meeting Minutes #8 : Christina Darstbanian
 * Meeting Minutes #9 : Jan Ong
+* Meeting Minutes #10 : James Partsafas
