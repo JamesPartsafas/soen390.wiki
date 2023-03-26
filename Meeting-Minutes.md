@@ -307,6 +307,18 @@ Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divlee
 - The purpose of users being able to save job search filters was clarified as being needed in the job recommendation system
 - The next team meeting was decided to take place on March 23 at 4:00 PM
 
+# Meeting #11 March 23, 2023 - 16:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+This meeting consisted of a round table of what has been completed for spring #4 and scheduling future meetings.
+
+- Everything on the backend has been completed, except for Tony's.
+- Frontend is mostly done.
+- Meetings in general should be at 8:00 PM.
+- Exceptionally, there will be a meeting on April 7th at 5:30 PM.
+
 ***
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
@@ -319,3 +331,4 @@ Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divlee
 * Meeting Minutes #8 : Christina Darstbanian
 * Meeting Minutes #9 : Jan Ong
 * Meeting Minutes #10 : James Partsafas
+* Meeting Minutes #11 : Zi Hao Tan
