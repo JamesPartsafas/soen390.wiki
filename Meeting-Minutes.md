@@ -248,7 +248,7 @@ The meeting concluded with assigning the following tasks for spring 4:
 - Finish the notification system
 
 
-
+***
 # Meeting #8 March 02, 2023 - 20:00
 **Participants**
 
@@ -268,7 +268,7 @@ The meeting concluded with assigning the following tasks for spring 4:
 - document upload 
 
 
-
+***
 # Meeting #9 March 09, 2023 - 20:00
 **Participants**
 
@@ -294,6 +294,7 @@ Sprint Planning for Sprint #4
 - Internal deadline: March 25th
 - Presentation: April 1st
 
+***
 # Meeting #10 March 16, 2023 - 17:00
 **Participants**
 
@@ -307,6 +308,7 @@ Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divlee
 - The purpose of users being able to save job search filters was clarified as being needed in the job recommendation system
 - The next team meeting was decided to take place on March 23 at 4:00 PM
 
+***
 # Meeting #11 March 23, 2023 - 16:00
 **Participants**
 
