@@ -322,6 +322,25 @@ This meeting consisted of a round table of what has been completed for spring #4
 - Exceptionally, there will be a meeting on April 7th at 5:30 PM.
 
 ***
+# Meeting #12 March 30, 2023 - 20:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+- Backend completed
+- Frontend mostly completed
+- Recommended jobs through notifications
+- Check responsiveness with TA
+- Unknown bug with jobs page
+- Everyone must do self-assessment
+- James needs to add Jacoco screenshots
+
+Sprint 5: 
+- Internal deadline: 16 April
+- Demo time: 27 April 4:00 pm
+- Presentation practice: 20 April 8:00 pm
+
+***
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
 * Meeting Minutes #2 : Christina Darstbanian
@@ -334,3 +353,4 @@ This meeting consisted of a round table of what has been completed for spring #4
 * Meeting Minutes #9 : Jan Ong
 * Meeting Minutes #10 : James Partsafas
 * Meeting Minutes #11 : Zi Hao Tan
+* Meeting Minutes #12 : Tony Yang
