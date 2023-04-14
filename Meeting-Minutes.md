@@ -341,6 +341,23 @@ Sprint 5:
 - Presentation practice: 20 April 8:00 pm
 
 ***
+# Meeting #13 April 13, 2023 - 20:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+- Backend completed
+- Frontend mostly done
+- Language option to be removed from the navbar drop-down
+- New bugs should be communicated to the group so that people can be assigned to them
+- Documentation should also be finished by April 16
+
+Sprint 5: 
+- Internal deadline: April 16
+- Demo : 27 April 4:00 pm
+- Presentation practice: 20 April 8:00 pm
+
+***
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
 * Meeting Minutes #2 : Christina Darstbanian
@@ -354,3 +371,4 @@ Sprint 5:
 * Meeting Minutes #10 : James Partsafas
 * Meeting Minutes #11 : Zi Hao Tan
 * Meeting Minutes #12 : Tony Yang
+* Meeting Minutes #13 : Divleen Ahluwalia
