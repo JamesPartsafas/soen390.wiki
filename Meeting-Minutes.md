@@ -358,7 +358,7 @@ Sprint 5:
 - Presentation practice: 20 April 8:00 pm
 
 ***
-# Meeting #14 April 13, 2023 - 20:00
+# Meeting #14 April 20, 2023 - 20:00
 **Participants**
 
 Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
