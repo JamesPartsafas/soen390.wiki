@@ -358,6 +358,17 @@ Sprint 5:
 - Presentation practice: 20 April 8:00 pm
 
 ***
+# Meeting #13 April 13, 2023 - 20:00
+**Participants**
+
+Jan Ong, James Partsafas, Christina Darstbanian, Ghaith Chrit, Tony Yang, Divleen Kaur Ahluwalia, Kenny Phan, Chad Buck, Zi Hao Tan
+
+- Practice PPT.
+- Discuss latest update on the bugs and if everything is done
+- Finalise decisions regarding un-verifying a company (unverified all recruiters and delete all posted jobs).
+- Verify that deployment is up-to-date.
+
+***
 # Meeting Minute Contributors
 * Meeting Minutes #1 : Divleen Ahluwalia
 * Meeting Minutes #2 : Christina Darstbanian
@@ -372,3 +383,4 @@ Sprint 5:
 * Meeting Minutes #11 : Zi Hao Tan
 * Meeting Minutes #12 : Tony Yang
 * Meeting Minutes #13 : Divleen Ahluwalia
+* Meeting Minutes #14 : Ghaith Chrit
